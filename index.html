@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <nav class="navbar"> <!-- Container para hindi sagad sa gilid ang laman. -->
+        <div class="container">
+            <a href="#home" class="logo">Vinxnt.Dev</a>
+            <ul class="nav-links"> <!-- Listahan ng links/content sa menu. -->
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main screen Section -->
+    <section id="home" class="main-screen">
+        <div class="container">
+            <!-- Picture -->
+            <img src="DeCastro_2x2.jpg" alt="Photo of Amiel" class="profile-pic">
+            
+            <h1>Hi, I'm <span class="name-design">AMIEL</span></h1>
+            <p>A Creative Web Developer building modern experiences.</p>
+            
+            <a href="#projects" class="btn">View My Work</a> <!-- Shortcut way to go to projects-->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am a developer passionate about building efficient and clean programs using various Languages.
+                During my early years in this field, my journey hasn't been linear.
+                I initially faced periods of doubt regarding my place in this industry.
+                However,  overcoming those hurdles only solidified my resolve to succeed.
+                I now actively seek opportunities for continuous learning so that I can contribute to the tech community with full confidence and technical excellence.</p>
+        </div>
+    </section>
+
+   <!-- Skills Section (FIXED) -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Skills</h2>
+
+            <div class="flex-grid"> <!-- Flex container para naka-align cards -->
+                <!-- Technical/Programming Skills -->
+                <div class="card">
+                    <h3>Programming Skills</h3>
+                    <ul class="skill-list">
+                        <li>HTML & CSS</li>
+                        <li>Responsive Design</li>
+                        <li>Git & GitHub</li>
+                        <li>Python</li>
+                        <li>C</li>
+                        <li>R</li>
+                        <li>Java</li>
+                    </ul>
+                </div>
+                
+                <!-- Soft Skills -->
+                <div class="card">
+                    <h3>Management & Soft Skills</h3>
+                    <ul class="skill-list">
+                        <li>Good Oral Communicator</li>
+                        <li>Constructive Listener</li>
+                        <li>Collaborative</li>
+                        <li>Task-Oriented</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="flex-grid">
+                
+                <!-- Project 1 -->
+                <div class="card">
+                    <h3>Portfolio Site</h3>
+                    <p>The personal branding website you are viewing right now.</p>
+                    <div class="tech-stack"> <!-- Mga nagamit na tech/language-->
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card">
+                    <h3>Pollution Planner</h3>
+                    <p>A data analysis application for visualizing pollution trends and calculating reduction strategies.</p>
+                    <div class="tech-stack">
+                        <span>R</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card">
+                    <h3>Library System</h3>
+                    <p>A console-based management system for tracking book inventory, borrower records, and logs by users.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="card">
+                    <h3>iPLAN</h3>
+                    <p>ICS Registration Planner. An application to help students schedule their classes effectively.</p>
+                    <div class="tech-stack">
+                        <span>Java</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <form class="contact-form"> <!-- Form para makapagsend ng message user(s) -->
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Batong Malake, Los Baños, Laguna | 0977-210-9901 </p>
+        <p>Facebook: Amiel Vincent De Castro | Instagram: @vinxntdc</p>
+        <p>&copy; 2026 Amiel. All rights reserved.</p>
+        <a href="#home" class="go-back">Back To Top</a> <!-- Link pabalik sa taas ng page -->
+    </footer>
+
+</body>
+</html>

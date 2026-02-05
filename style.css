@@ -1,0 +1,183 @@
+/* NOTE: Nilagyan ko po per line ng comment para madali ko po
+malaman anong changes ang ginagawa po nila (at since ito po yung
+first time ko po na intindihin po talaga changes ng css)
+Apologies po sir if masyado pong marami, salamat po! */
+
+
+/* GENERAL STYLES */
+body {
+    margin: 0; /* Tanggalin default space/border sa gilid ng browser */
+    font-family: Arial, sans-serif; /* Simple font para malinis tingnan */
+    background-color: #1e1e24; /* Dark Background */
+    color: #f0f0f0; /* Light Text contrast sa background */
+    line-height: 1.6; /* Space between lines para hindi dikit-dikit text */
+}
+
+html {
+    scroll-behavior: smooth; /* Para dahan-dahan ang scroll pag nag-click sa links */
+}
+
+/* NAVIGATION BAR */
+/* Child Selector > Selects the specific div inside nav */
+nav > .container {
+    display: flex;  /* Gawing Flex Container para ma-control ang layout */
+    justify-content: space-between; /* Itulak ang Logo sa kaliwa, Links sa kanan */
+    align-items: center;  /* I-center vertically ang logo at links */
+    padding: 20px;   /* Maglagay ng space sa loob ng container */
+    background-color: #2b2b33; /* Kulay ng navbar background */
+}
+
+/* Descendant Selector: Lahat ng links (a) sa loob ng navbar */
+.navbar a {
+    color: #f0f0f0; /* White text ng links */
+    text-decoration: none; /* Remove underline sa links */
+}
+
+/* NAVIGATION LINKS (About, Skills, etc.) */
+.nav-links {
+    display: flex; /* I-hilera ang mga links (row format) */
+    list-style: none; /* Remove bullet points ng list */
+    gap: 20px; /* Lagay ng space between links in nav bar */
+}
+
+.logo {
+    font-size: 24px; /* Palakihin text ng Logo */
+    font-weight: bold; /* Bold font ng logo */
+    color: #4fd1c5; /* Teal color of name logo */
+}
+
+/* HERO SECTION (Intro) */
+.main-screen {
+    height: 80vh; /* Sakupin ang 80% ng height ng screen */
+    display: flex; /* Gamit ulit ng Flexbox for alignment */
+    flex-direction: column; /* Stack picture, text, at button pababa */
+    justify-content: center; /* Center lahat vertically (gitna ng taas-baba) */
+    align-items: center; /* Center lahat horizontally (gitna ng kaliwa-kanan) */
+    text-align: center; /* Center ang text mismo */
+}
+
+.profile-pic {
+    width: 250px;             
+    height: 250px;
+    border-radius: 50%; /* Circle picture */
+    border: 3px solid #4fd1c5; /* Teal border */
+    margin-bottom: 20px; /* Space ilalim ng picture */
+    object-fit: cover; /* Para 'di stretched image */
+}
+
+.name-design {
+    color: #4fd1c5; /* Teal color name */
+}
+
+/* SECTIONS (About, Skills, Projects) */
+.container {
+    width: 80%; /* 80% lang ng screen lapad para 'di sagad */
+    margin: auto; /* Container center ng screen */
+    padding-top: 40px; /* Space sa taas */
+    padding-bottom: 40px; /* Space sa baba */
+}
+
+/* FLEXBOX GRID (Para sa Cards) */
+.flex-grid {
+    display: flex; /* Flex container */
+    flex-wrap: wrap; /* Ibababa cards pag hindi na kasya sa row */
+    justify-content: center; /* Center mga cards sa gitna ng website */
+    gap: 20px; /* Space sa pagitan ng mga cards */
+}
+
+/* CARD DESIGN */
+.card {
+    background-color: #2b2b33; /* Card background color */
+    padding: 20px; /* Space sa loob ng card */
+    border-radius: 8px; /* Curve sides ng card */
+    border: 1px solid #444; /* Thin border */
+    flex: 1 1 300px; /* Expand kung may space, lumiit kung wala, pero start sa 300px */
+    max-width: 400px; /* Wag palampasin 400px width */
+    transition: 0.3s; /* Smooth ang animation para sa hover */
+}
+
+/* HOVER EFFECT (Animation) */
+.card:hover {
+    transform: translateY(-10px); /* Ililift card ng 10px pag nakatutok cursor */
+    border-color: #4fd1c5; /* Teal border color pag nakatutok cursor */
+}
+
+/* SKILLS (Yung parang capsule) */
+.skill-list {
+    list-style: none; /* Tanggalin bullet points */
+    padding: 0; /* Tanggalin default padding */
+    display: flex; /* Latag/hilera ang skills */
+    flex-wrap: wrap; /* Ibaba sa next line pag puno na */
+    gap: 10px; /* Space between them */
+}
+
+.skill-list li {
+    background-color: #333; /* Darker background */
+    padding: 5px 15px; /* Space sa loob ng bawat skill container */
+    border-radius: 15px; /* Gawing "capsule" shape */
+    border: 1px solid #555; /* For Border */
+}
+
+.tech-stack span {
+    color: #4fd1c5; /* Teal text color */
+    margin-right: 10px; /* Right-side space ng bawat mentioned tech */
+    font-weight: bold; /* Bold text */
+}
+
+/* BUTTONS & FORMS */
+.btn, .btn-small {
+    background-color: #4fd1c5; /* Teal background */
+    color: black; /* Black text para readable */
+    padding: 10px 20px; /* Used para sa size ng button */
+    text-decoration: none; /* Walang underline */
+    border-radius: 5px; /* Curve edge */
+    display: inline-block; /* Para sumunod sa padding/margin rules */
+    border: none; /* Remove default border. */
+    margin-top: 10px; /* Top-side Space */
+}
+
+.btn-small {
+    background-color: transparent; /* Walang background color */
+    border: 1px solid #4fd1c5; /* Teal border (outline style) */
+    color: #4fd1c5; /* Teal text color */
+}
+
+input, textarea {
+    width: 100%; /* Sakupin buong lapad ng container */
+    padding: 10px; /* Space sa loob ng input box */
+    margin-bottom: 10px; /* Space sa ilalim */
+    background-color: #2b2b33; /* Dark background ng input */
+    border: 1px solid #444; /* Border ng input */
+    color: white; /* Font color ng user input */
+}
+
+/* FOOTER STYLES */
+footer {
+    text-align: center;  /* Center text */
+    padding: 40px 0;  /* Space sa taas and baba */
+    color: #888;  /* Grey or gray text */
+    border-top: 1px solid #333; /* Line above ng footer*/
+}
+
+.go-back {
+    color: #4fd1c5;  /* Teal link */
+    text-decoration: none; /* Remove underline */
+    display: inline-block; /* Para ma-apply margin */
+    margin-top: 15px; /* Space sa taas */
+    font-weight: bold; /* Font thickness */
+}
+
+/* MOBILE RESPONSIVENESS (For phones. Noy yet explored too much) */
+@media (max-width: 768px) {
+    /* Pag maliit ang screen (tablet/phone) */
+    
+    nav > .container {
+        flex-direction: column; /* Dtack ang Logo at Links vertically */
+    }
+    
+    .nav-links {
+        flex-direction: column; /* Stack din ang mga links (About, Skills, etc.) */
+        padding: 0;  /* Tanggalin extra padding. */
+        text-align: center; /* Gitna text */
+    }
+}
